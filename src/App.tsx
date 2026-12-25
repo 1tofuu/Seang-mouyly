@@ -6,12 +6,10 @@
 import { useState } from 'react';
 import { CelebrationSection } from './components/CelebrationSection';
 import { EnvelopeScreen } from './components/EnvelopeScreen';
-import { FinalSurpriseSection } from './components/FinalSurpriseSection';
 import { HeroSection } from './components/HeroSection';
 import { MemoriesNotebook } from './components/MemoriesNotebook';
 import { MemoryCameraSection } from './components/MemoryCameraSection';
 import { MemoryLightbox } from './components/MemoryLightbox';
-import { ScrapbookHeader } from './components/ScrapbookHeader';
 import { StoryTimelineSection } from './components/StoryTimelineSection';
 import { ThingsILoveSection } from './components/ThingsILoveSection';
 import {
@@ -64,7 +62,6 @@ export default function App() {
         <EnvelopeScreen onEnterScrapbook={handleEnterScrapbook} />
       ) : (
         <main id="main-experience">
-          <ScrapbookHeader />
           <HeroSection />
           <MemoriesNotebook
             onSelectMemory={handleSelectMemory}
@@ -75,10 +72,6 @@ export default function App() {
           <ThingsILoveSection />
           <StoryTimelineSection onSelectMemory={handleSelectMemory} />
           <CelebrationSection />
-          <FinalSurpriseSection
-            senderName={senderName}
-            onReplayEnvelope={handleReplayEnvelope}
-          />
         </main>
       )}
 

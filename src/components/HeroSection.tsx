@@ -60,9 +60,9 @@ export const HeroSection: React.FC = () => {
             <div className="washi-tape washi-tape--lavender" aria-hidden="true" />
             <figure className="relative aspect-[4/3] overflow-hidden rounded-[3px] bg-[#FCE7F3]">
               <SafeImage
-                src={IMAGES.heroFloral}
-                alt="Soft blush roses and cream peonies in warm light"
-                className="h-full w-full object-cover"
+                src="/images/hero-photo.jpg"
+                alt="Seang Mouyly"
+                className="h-full w-full object-cover object-[50%_22%]"
                 width={800}
                 height={600}
                 fallbackTitle="For Seang Mouyly ♡"

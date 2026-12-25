@@ -26,10 +26,6 @@ export const StoryTimelineSection: React.FC<StoryTimelineSectionProps> = ({
     >
       <div className="container-scrapbook">
         <header className="section-header-scrapbook">
-          <span className="eyebrow-scrapbook">
-            <Heart className="h-3.5 w-3.5" aria-hidden="true" />
-            Page 04 · Our Timeline
-          </span>
           <h2 id="story-heading" className="section-title-scrapbook">
             Our Little Story
           </h2>

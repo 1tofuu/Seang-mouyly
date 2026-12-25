@@ -20,10 +20,6 @@ export const ThingsILoveSection: React.FC = () => {
     >
       <div className="container-scrapbook">
         <header className="section-header-scrapbook">
-          <span className="eyebrow-scrapbook">
-            <Flower2 className="h-3.5 w-3.5" aria-hidden="true" />
-            Page 03 · Handwritten Notes
-          </span>
           <h2 id="love-notes-heading" className="section-title-scrapbook">
             Things I Love About You
           </h2>

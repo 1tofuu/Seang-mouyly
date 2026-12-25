@@ -95,11 +95,11 @@ export const CelebrationSection: React.FC = () => {
               }}
             >
               <SafeImage
-                src={IMAGES.birthdayCake}
-                alt="Pink frosted birthday cake adorned with roses and lit candles"
+                src="/images/wish-photo.jpg"
+                alt="Seang Mouyly at dinner"
                 width={600}
                 height={600}
-                className="h-full w-full object-cover"
+                className="h-full w-full object-cover object-[50%_20%]"
                 fallbackTitle="Happy Birthday Cake 🎂"
               />
 
@@ -122,58 +122,28 @@ export const CelebrationSection: React.FC = () => {
 
           {/* Right Content: Wishes & Input */}
           <div className="text-center md:text-left">
-            <span className="eyebrow-scrapbook">
-              <Cake className="h-3.5 w-3.5" aria-hidden="true" />
-              Page 05 · Make A Wish
-            </span>
-
             <h2 id="celebration-heading" className="section-title-scrapbook">
               Make A Wish, My Love
             </h2>
 
-            <p className="mt-6 leading-[1.75] text-[#6B6470] text-pretty">
-              Close your eyes, take a breath, and wish for something wonderful. Whatever you are
-              dreaming of this year, I will be right beside you cheering you on.
-            </p>
-
-            <ul className="mx-auto mt-6 flex max-w-[380px] list-none flex-col gap-2.5 text-left md:mx-0">
-              <li className="flex items-center gap-2.5 text-[var(--text-sm)] text-[#4A4250]">
-                <Sparkles className="h-4 w-4 shrink-0 text-[#C9789F]" aria-hidden="true" />
-                <span>For mornings filled with peace and laughter</span>
-              </li>
-              <li className="flex items-center gap-2.5 text-[var(--text-sm)] text-[#4A4250]">
-                <Sun className="h-4 w-4 shrink-0 text-[#C9789F]" aria-hidden="true" />
-                <span>For adventures to places we have yet to see</span>
-              </li>
-              <li className="flex items-center gap-2.5 text-[var(--text-sm)] text-[#4A4250]">
-                <Heart className="h-4 w-4 shrink-0 text-[#C9789F]" aria-hidden="true" />
-                <span>For a year as radiant and kind as you are</span>
-              </li>
-            </ul>
+            <div className="mt-6 space-y-4 leading-[1.75] text-[#6B6470] text-pretty">
+              <p>
+                I just want you to know how special you are to me. You make my days brighter, my
+                heart happier, and my life so much sweeter. Even when I’m busy or we’re far apart,
+                you’re always in my thoughts.
+              </p>
+              <p>
+                I hope you always smile, take care of yourself, and remember that you have someone
+                who loves you so much. I may not be perfect, but I promise to keep trying to make
+                you happy and give you the love you deserve.
+              </p>
+              <p>
+                You’re my favorite person, my sweetest blessing, and my cutest girl forever. I love
+                you so much, baby.
+              </p>
+            </div>
 
             <div className="mt-10 flex flex-col items-center gap-3 md:items-start">
-              <div className="w-full max-w-[380px]">
-                <label htmlFor="wish-input" className="sr-only">
-                  Write your birthday wish
-                </label>
-                <input
-                  id="wish-input"
-                  type="text"
-                  value={wishText}
-                  onChange={(e) => setWishText(e.target.value)}
-                  onKeyDown={(e) => {
-                    if (e.key === 'Enter') {
-                      e.preventDefault();
-                      handleMakeWish();
-                    }
-                  }}
-                  placeholder="Write your birthday wish…"
-                  maxLength={120}
-                  autoComplete="off"
-                  className="min-h-[46px] w-full rounded-full border border-[rgba(232,160,191,0.55)] bg-[#FFF5FA] px-5 py-2.5 text-base text-[#4A4250] transition-[border-color,box-shadow] duration-200 placeholder:text-[#6B6470] focus:border-[#C9789F] focus:shadow-[0_0_0_3px_rgba(232,160,191,0.28)] focus:outline-none"
-                />
-              </div>
-
               <div className="flex w-full flex-col flex-wrap justify-center gap-3 sm:w-auto sm:flex-row md:justify-start">
                 <button
                   ref={celebrateBtnRef}
@@ -198,9 +168,8 @@ export const CelebrationSection: React.FC = () => {
               <p
                 role="status"
                 aria-live="polite"
-                className={`min-h-[1.5rem] font-[family-name:var(--font-script)] text-[1.65rem] text-[#C9789F] transition-all duration-400 ${
-                  feedbackMessage ? 'translate-y-0 opacity-100' : 'translate-y-1.5 opacity-0'
-                }`}
+                className={`min-h-[1.5rem] font-[family-name:var(--font-script)] text-[1.65rem] text-[#C9789F] transition-all duration-400 ${feedbackMessage ? 'translate-y-0 opacity-100' : 'translate-y-1.5 opacity-0'
+                  }`}
               >
                 {feedbackMessage}
               </p>

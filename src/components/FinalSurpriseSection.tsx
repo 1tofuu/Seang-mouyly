@@ -111,32 +111,6 @@ export const FinalSurpriseSection: React.FC<FinalSurpriseSectionProps> = ({
             </p>
           </div>
         </article>
-
-        <footer className="relative z-[2] mt-[clamp(2.5rem,5vw,4rem)] flex flex-col items-center justify-between gap-3 border-t border-dashed border-[rgba(232,160,191,0.55)] pt-6 text-[var(--text-xs)] tracking-[0.06em] text-[#6B6470] sm:flex-row">
-          <span>Crafted with love for Seang Mouyly</span>
-
-          <div className="flex flex-wrap justify-center gap-2.5">
-            <button
-              type="button"
-              onClick={onReplayEnvelope}
-              className="inline-flex min-h-[44px] cursor-pointer items-center gap-1.5 rounded-full border border-[rgba(232,160,191,0.55)] bg-white px-4 py-2 text-[var(--text-xs)] whitespace-nowrap text-[#C9789F] transition-colors hover:bg-[#FCE7F3]"
-            >
-              <Mail className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Replay Envelope</span>
-            </button>
-
-            <a
-              href="#welcome"
-              onClick={scrollToTop}
-              className="inline-flex min-h-[44px] items-center gap-1.5 rounded-full border border-[rgba(232,160,191,0.55)] bg-white px-4 py-2 text-[var(--text-xs)] whitespace-nowrap text-[#C9789F] no-underline transition-colors hover:bg-[#FCE7F3]"
-            >
-              <ArrowUp className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Back to Top</span>
-            </a>
-          </div>
-
-          <span>Happy Birthday · 2026</span>
-        </footer>
       </div>
     </section>
   );

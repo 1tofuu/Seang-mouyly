@@ -29,10 +29,6 @@ export const MemoryCameraSection: React.FC<MemoryCameraSectionProps> = ({
     >
       <div className="container-scrapbook">
         <header className="section-header-scrapbook">
-          <span className="eyebrow-scrapbook">
-            <Camera className="h-3.5 w-3.5" aria-hidden="true" />
-            Page 02 · Pink Checkered Collage
-          </span>
           <h2 id="camera-heading" className="section-title-scrapbook">
             Our Memory Camera
           </h2>

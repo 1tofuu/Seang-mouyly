@@ -112,10 +112,6 @@ export const MemoriesNotebook: React.FC<MemoriesNotebookProps> = ({
     >
       <div id="letter" className="container-scrapbook">
         <header className="section-header-scrapbook">
-          <span className="eyebrow-scrapbook">
-            <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
-            Page 01 · Open Notebook
-          </span>
           <h2 id="memories-heading" className="section-title-scrapbook">
             Our Little Memories
           </h2>
